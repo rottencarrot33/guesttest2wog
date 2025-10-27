@@ -2,7 +2,7 @@
 
 const CONCIERGE_EMAIL = "sakis@futuregroup.gr";
 const CURRENCY = "€";
-const WHATSAPP_BY_ISLAND = {"lefkada": "00306974462858"};
+const WHATSAPP_BY_ISLAND = {"lefkada": "+306974462858"};
 
 // Categories (no images; placeholders only)
 const CATEGORIES = [
